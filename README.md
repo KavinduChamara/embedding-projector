@@ -1,3 +1,21 @@
+# Embedding Projector
+
+Local, standalone visualization of high-dimensional embedding data, based on
+TensorFlow Embedding Projector and informed by `embedding-projector-js`.
+
+## Run locally
+
+```shell
+cd ~/Workspace/Personal/embedding-projector
+npm start
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+The website itself has no install step or runtime dependencies. NumPy and
+OpenCV are only needed if you want to generate new demo datasets with
+`projector.py`.
+
 ## Intro
 Visualization of high dimensional data is very important in data science. Google has open-sourced a tool called `Embedding Projector` which makes it much easier. It is a build-in tool of Google's [TensorFlow](https://tensorflow.org) framework. And there is also a standalone version [here](https://github.com/tensorflow/embedding-projector-standalone)
 
@@ -64,4 +82,3 @@ write_tsv_embeddings(prefix, feats, labels=None):
 Tsv files can be load in the web page on-line.
 
 For more details, read the code please.
-

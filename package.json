@@ -1,0 +1,17 @@
+{
+  "name": "embedding-projector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local standalone embedding visualization tool based on TensorFlow Embedding Projector.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "build:umap": "esbuild src/umap-entry.js --bundle --minify --format=iife --global-name=UMAPLibrary --outfile=vendor/umap.bundle.js"
+  },
+  "dependencies": {
+    "umap-js": "^1.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  }
+}

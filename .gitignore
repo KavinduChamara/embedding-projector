@@ -82,6 +82,7 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
+node_modules/
 .env
 .venv
 env/
